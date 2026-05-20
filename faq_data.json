@@ -1,0 +1,72 @@
+{
+  "faqs": [
+    {
+      "question": "What services do you offer?",
+      "answer": "We offer a wide range of services including Custom Software Development, Web Design, AI & Machine Learning integration, and Cloud Architecture."
+    },
+    {
+      "question": "What are your opening hours?",
+      "answer": "Our team is available Monday through Friday, from 9:00 AM to 6:00 PM EST. Our support team is available 24/7 for urgent issues."
+    },
+    {
+      "question": "How much does it cost?",
+      "answer": "Pricing depends on the scope of the project. We offer fixed-price contracts for well-defined projects and hourly rates for ongoing development. Contact us for a free quote!"
+    },
+    {
+      "question": "Where are you located?",
+      "answer": "We are a remote-first company with our headquarters located in San Francisco, CA. However, our team members work across multiple time zones."
+    },
+    {
+      "question": "How can I contact support?",
+      "answer": "You can reach our support team by emailing support@horizontechx.com or calling +1-800-555-0199."
+    },
+    {
+      "question": "Do you provide order support?",
+      "answer": "Yes, if you need help with an ongoing project or order, please check your project dashboard or email orders@horizontechx.com."
+    },
+    {
+      "question": "What is your refund policy?",
+      "answer": "We ensure 100% satisfaction. If you are not satisfied with the initial milestone delivery, we offer a full refund before the second phase begins."
+    },
+    {
+      "question": "Can you build an AI chatbot for my website?",
+      "answer": "Absolutely! We specialize in NLP and building custom AI chatbots tailored to your specific business needs."
+    },
+    {
+      "question": "How long does a typical project take?",
+      "answer": "Project timelines vary greatly depending on complexity. A simple website might take 2-4 weeks, while a complex AI integration or custom SaaS platform could take 3-6 months. We provide a detailed roadmap before starting."
+    },
+    {
+      "question": "What technologies do you use?",
+      "answer": "Our stack includes Python, React, Next.js, Node.js, and cloud platforms like AWS and Google Cloud. For AI, we leverage PyTorch, TensorFlow, Scikit-Learn, and cutting-edge LLM APIs."
+    },
+    {
+      "question": "Do you offer post-launch maintenance?",
+      "answer": "Yes, we offer ongoing maintenance and support packages to ensure your software remains updated, secure, and fully functional after the initial launch."
+    },
+    {
+      "question": "Will you sign a Non-Disclosure Agreement (NDA)?",
+      "answer": "Absolutely. We respect your intellectual property and are fully willing to sign an NDA before you share any confidential project details with us."
+    },
+    {
+      "question": "What payment methods do you accept?",
+      "answer": "We accept major credit cards, bank wire transfers, and popular online payment gateways like PayPal and Stripe."
+    },
+    {
+      "question": "Can I hire a dedicated developer from your team?",
+      "answer": "Yes, we offer staff augmentation services. You can hire dedicated developers from our talent pool to work exclusively on your project on a full-time or part-time basis."
+    },
+    {
+      "question": "Do you design the UI/UX as well?",
+      "answer": "Yes, we have a dedicated team of UI/UX designers who create beautiful, intuitive, and user-centric interfaces before we write a single line of code."
+    },
+    {
+      "question": "Who owns the source code after the project is completed?",
+      "answer": "Once the project is completed and fully paid for, the intellectual property and source code are entirely transferred to you."
+    },
+    {
+      "question": "How do you handle project communication?",
+      "answer": "We maintain transparent communication through Slack, weekly video calls on Zoom/Google Meet, and project management tools like Jira or Trello."
+    }
+  ]
+}
